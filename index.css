@@ -1,0 +1,30 @@
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Ensures content isn't hidden behind the fixed navbar */
+}
+
+body {
+  background-color: #09090b;
+  color: #e4e4e7;
+  font-family: "Inter", sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
